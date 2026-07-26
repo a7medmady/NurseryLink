@@ -67,6 +67,7 @@ class _LoginState extends State<Login> {
                         onTap: () {
                           if (formKey.currentState!.validate()) {
                             // --------------------------------
+                            Navigator.pushNamed(context, 'teacher display');
                           }
                         },
                         emailController: emailController,

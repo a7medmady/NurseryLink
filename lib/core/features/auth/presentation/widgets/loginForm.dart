@@ -42,7 +42,7 @@ class _LoginFormState extends State<LoginForm> {
             style: TextStyle(
               fontSize: AppFonts.small,
               fontWeight: FontWeight.w400,
-              color: Colors.grey,
+              color: AppColors.secondary,
             ),
             textAlign: TextAlign.center,
           ),
@@ -62,7 +62,8 @@ class _LoginFormState extends State<LoginForm> {
           controller: widget.passwordController,
           hint: '********',
           icon: Icons.visibility_off,
-          textInputAction: TextInputAction.done,
+          textInputAction: TextInputAction.done, 
+          onPressed: () {  },
         ),
 
         // forget password

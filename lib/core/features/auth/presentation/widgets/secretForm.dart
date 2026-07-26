@@ -8,13 +8,15 @@ class SecretForm extends StatefulWidget {
   final String hint;
   final IconData icon;
   final TextInputAction textInputAction;
+  final Function() onPressed;
   const SecretForm({
     super.key,
     required this.title,
     required this.controller,
     required this.hint,
     required this.icon, 
-    required this.textInputAction,
+    required this.textInputAction, 
+    required this.onPressed,
   });
 
   @override
@@ -41,7 +43,10 @@ class _SecretFormState extends State<SecretForm> {
             controller: widget.controller,
             decoration: InputDecoration(
               prefixIcon: Icon(Icons.lock, color: Colors.grey),
-              suffixIcon: Icon(widget.icon, color: Colors.grey),
+              suffixIcon: IconButton(
+                icon: Icon(widget.icon, color: Colors.grey),
+                onPressed: widget.onPressed,
+              ),
               border: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(10.r),
                 borderSide: const BorderSide(color: Colors.grey),

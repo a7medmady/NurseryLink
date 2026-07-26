@@ -16,7 +16,7 @@ class Contact extends StatelessWidget {
           style: TextStyle(
             fontSize: AppFonts.small,
             fontWeight: FontWeight.w400,
-            color: Colors.grey,
+            color: AppColors.secondary,
           ),
           children: [
             TextSpan(
