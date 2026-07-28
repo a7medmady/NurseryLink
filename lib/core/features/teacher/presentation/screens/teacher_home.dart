@@ -23,21 +23,27 @@ class _TeacherHomeState extends State<TeacherHome> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                'Good morning, Teacher Laila! 👋',
-                style: TextStyle(
-                  fontSize: AppFonts.large,
-                  fontWeight: FontWeight.w900,
-                  color: AppColors.black,
+              Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: Text(
+                  'Good morning, Teacher Laila! 👋',
+                  style: TextStyle(
+                    fontSize: AppFonts.large,
+                    fontWeight: FontWeight.w900,
+                    color: AppColors.black,
+                  ),
                 ),
               ),
 
-              Text(
-                'Here\'s what\'s happening in your class today.',
-                style: TextStyle(
-                  fontSize: AppFonts.small,
-                  fontWeight: FontWeight.w400,
-                  color: AppColors.black,
+              Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: Text(
+                  'Here\'s what\'s happening in your class today.',
+                  style: TextStyle(
+                    fontSize: AppFonts.small,
+                    fontWeight: FontWeight.w400,
+                    color: AppColors.black,
+                  ),
                 ),
               ),
 

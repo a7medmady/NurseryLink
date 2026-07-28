@@ -15,7 +15,7 @@ class _ScrollState extends State<Scroll> {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.all(8.0),
+      padding: EdgeInsets.only(top: 10.h, bottom: 10.h),
       child: Container(
         width: double.infinity,
         height: 60.h,

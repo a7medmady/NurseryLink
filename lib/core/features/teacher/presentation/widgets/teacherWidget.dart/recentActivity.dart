@@ -12,7 +12,6 @@ class RecentActivity extends StatelessWidget {
       padding: const EdgeInsets.all(10.0),
       margin: const EdgeInsets.all(10.0),
       width: double.infinity,
-      height: 500.h,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(30.r),
         color: Colors.white,
@@ -56,19 +55,18 @@ class RecentActivity extends StatelessWidget {
                 ),
               ],
             ),
-            Expanded(
-              child: ListView.builder(
-                itemCount: 4,
-                physics: const NeverScrollableScrollPhysics(),
-                itemBuilder: (context, index) {
-                  return ItemActivity(
-                    title: 'Mariam ate all her lunch',
-                    subtitle: '12:30 PM • Meal Log',
-                    icon: Icons.check_circle,
-                    backgroundColor: Colors.green,
-                  );
-                },
-              ),
+            ListView.builder(
+              shrinkWrap: true,
+              itemCount: 4,
+              physics: const NeverScrollableScrollPhysics(),
+              itemBuilder: (context, index) {
+                return ItemActivity(
+                  title: 'Mariam ate all her lunch',
+                  subtitle: '12:30 PM • Meal Log',
+                  icon: Icons.check_circle,
+                  backgroundColor: Colors.green,
+                );
+              },
             ),
           ],
         ),

@@ -17,7 +17,7 @@ class _StudentsState extends State<Students> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Padding(
-        padding: EdgeInsets.all(10.w),
+        padding: EdgeInsets.all(18.w),
         child: SingleChildScrollView(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -58,11 +58,7 @@ class _StudentsState extends State<Students> {
               ),
 
               // Students
-              ListStudents(
-                onTap: () {
-                  
-                },
-              ),
+              ListStudents(onTap: () {}),
 
               SizedBox(height: 120.h),
 
@@ -83,7 +79,6 @@ class _StudentsState extends State<Students> {
           ),
         ),
       ),
-
 
       // add student
       floatingActionButton: FloatingActionButton(

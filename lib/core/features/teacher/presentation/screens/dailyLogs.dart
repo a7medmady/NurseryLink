@@ -18,7 +18,7 @@ class _DailyLogsState extends State<DailyLogs> {
     return Scaffold(
       body: SingleChildScrollView(
         child: Padding(
-          padding: EdgeInsets.all(10.w),
+          padding: EdgeInsets.all(18.w),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:nurserylink/core/features/auth/presentation/screens/login.dart';
+import 'package:nurserylink/core/features/parent/presentation/screens/parent_display.dart';
 import 'package:nurserylink/core/features/teacher/presentation/screens/teacher_display.dart';
 import 'package:nurserylink/core/splash/screens/page_view.dart';
 import 'package:nurserylink/core/splash/screens/splash.dart';
@@ -20,12 +21,13 @@ class MyApp extends StatelessWidget {
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         routes: {
-          'splash': (context) => Splash(),
-          'page': (context) => Boarding(),
-          'login': (context) => Login(),
-          'teacher display': (context) => TeacherDisplay(),
+          'splash': (context) => const Splash(),
+          'page': (context) => const Boarding(),
+          'login': (context) => const Login(),
+          'teacher display': (context) => const TeacherDisplay(),
+          'parent display': (context) => const ParentDisplay(),
         },
-        initialRoute: 'splash',
+        initialRoute: 'parent display',
       ),
     );
   }

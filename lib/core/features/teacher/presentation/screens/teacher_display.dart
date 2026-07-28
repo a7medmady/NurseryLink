@@ -19,6 +19,13 @@ class _TeacherDisplayState extends State<TeacherDisplay> {
   final List pages = [TeacherHome(), Students(), DailyLogs()];
   final List pageNames = ['NurseryLink', 'Sunshine Class', 'Daily Logs'];
 
+  // bottom navigation bar
+  final List<Map<String, dynamic>> items = const [
+    {'icon': Icons.home, 'label': 'Home'},
+    {'icon': Icons.face, 'label': 'Students'},
+    {'icon': Icons.edit_calendar, 'label': 'Logs'},
+  ];
+
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -34,7 +41,9 @@ class _TeacherDisplayState extends State<TeacherDisplay> {
           ),
           actions: [
             IconButton(
-              onPressed: () {},
+              onPressed: () {
+                // -----------------------
+              },
               icon: Icon(Icons.notifications_on_outlined),
             ),
           ],
@@ -46,6 +55,7 @@ class _TeacherDisplayState extends State<TeacherDisplay> {
         body: pages[currntIndex],
 
         bottomNavigationBar: CustomBottom(
+          items: items,
           currentIndex: currntIndex,
           onTapped: (index) {
             setState(() {

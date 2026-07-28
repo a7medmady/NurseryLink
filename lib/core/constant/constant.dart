@@ -7,7 +7,7 @@ class AppFonts {
 }
 
 class AppColors {
-  static const Color primay = Color.fromARGB(210, 152, 67, 232);
+  static const Color primay = Color.fromARGB(210, 142, 51, 227);
   static const Color secondary = Colors.grey;
   static const Color white = Colors.white;
   static const Color black = Colors.black;

@@ -5,17 +5,14 @@ import 'package:nurserylink/core/constant/constant.dart';
 class CustomBottom extends StatelessWidget {
   final int currentIndex;
   final Function(int) onTapped;
+  final List<Map<String, dynamic>> items;
   const CustomBottom({
     super.key,
     required this.currentIndex,
     required this.onTapped,
+    required this.items,
   });
 
-  final List<Map<String, dynamic>> items = const [
-    {'icon': Icons.home, 'label': 'Home'},
-    {'icon': Icons.face, 'label': 'Students'},
-    {'icon': Icons.edit_calendar, 'label': 'Logs'},
-  ];
 
   @override
   Widget build(BuildContext context) {
